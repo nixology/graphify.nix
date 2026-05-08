@@ -1,0 +1,98 @@
+{
+  "nodes": {
+    "core": {
+      "inputs": {
+        "flake-parts": "flake-parts"
+      },
+      "locked": {
+        "lastModified": 1777814889,
+        "narHash": "sha256-U64t9T1YK4RQdwcQsdtFfy+0X4wQcKmAtMWgpsIP6ZA=",
+        "owner": "nixology",
+        "repo": "core.nix",
+        "rev": "756737f18aca2b9b1fb217cb625c1a5a336f2dcf",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixology",
+        "repo": "core.nix",
+        "type": "github"
+      }
+    },
+    "flake": {
+      "inputs": {
+        "core": "core"
+      },
+      "locked": {
+        "lastModified": 1777823545,
+        "narHash": "sha256-xsck9PDsrmnitL+Wgi9KDL2kGzUuVGuRxAZt4X8lfSY=",
+        "owner": "nixology",
+        "repo": "flake.nix",
+        "rev": "85221ef9d5a77942354fa5b217bed6ddbefa32ae",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixology",
+        "repo": "flake.nix",
+        "type": "github"
+      }
+    },
+    "flake-parts": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib"
+      },
+      "locked": {
+        "lastModified": 1775087534,
+        "narHash": "sha256-91qqW8lhL7TLwgQWijoGBbiD4t7/q75KTi8NxjVmSmA=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "3107b77cd68437b9a76194f0f7f9c55f2329ca5b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "graphify": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1778181422,
+        "narHash": "sha256-sSlmYPDwY43ro+kd5uQyvE9cEPNAMXUd5TIEPcaoioc=",
+        "owner": "safishamsi",
+        "repo": "graphify",
+        "rev": "ef1050b0e4134df0bd59956b0f900dc3c83e8184",
+        "type": "github"
+      },
+      "original": {
+        "owner": "safishamsi",
+        "ref": "v0.7.10",
+        "repo": "graphify",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib": {
+      "locked": {
+        "lastModified": 1774748309,
+        "narHash": "sha256-+U7gF3qxzwD5TZuANzZPeJTZRHS29OFQgkQ2kiTJBIQ=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "333c4e0545a6da976206c74db8773a1645b5870a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "flake": "flake",
+        "graphify": "graphify"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
